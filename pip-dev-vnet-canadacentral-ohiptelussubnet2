@@ -1,0 +1,24 @@
+{
+    "name": "pip-dev-vnet-canadacentral-ohiptelussubnet2",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/wink-ohip-telus-rg/providers/Microsoft.Network/publicIPAddresses/pip-dev-vnet-canadacentral-ohiptelussubnet2",
+    "etag": "W/\"074d9db8-984b-4759-b932-5cfe21e7e4ca\"",
+    "location": "canadacentral",
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "1c6ae61c-d548-4ce4-b49b-8fe2479b23d4",
+        "ipAddress": "4.206.121.152",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": [],
+        "ddosSettings": {
+            "protectionMode": "VirtualNetworkInherited"
+        }
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

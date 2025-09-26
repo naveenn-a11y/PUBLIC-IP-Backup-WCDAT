@@ -1,0 +1,21 @@
+{
+    "name": "winkdevohiptelusvmip995",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/wink-ohip-telus-rg/providers/Microsoft.Network/publicIPAddresses/winkdevohiptelusvmip995",
+    "etag": "W/\"0510dceb-61ae-4912-a011-1091d4137a6e\"",
+    "location": "canadacentral",
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "e107e91c-9c13-4f8c-8902-0ffbeca4dd11",
+        "ipAddress": "4.206.152.127",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": []
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

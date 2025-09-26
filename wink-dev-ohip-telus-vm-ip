@@ -1,0 +1,21 @@
+{
+    "name": "wink-dev-ohip-telus-vm-ip",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/wink-ohip-telus-rg/providers/Microsoft.Network/publicIPAddresses/wink-dev-ohip-telus-vm-ip",
+    "etag": "W/\"1f48a24f-278e-4c6f-b46e-47cc0eae009d\"",
+    "location": "canadacentral",
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "ffe5245f-43f0-45a6-b1f0-cfd95599fd72",
+        "ipAddress": "52.139.29.8",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": []
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

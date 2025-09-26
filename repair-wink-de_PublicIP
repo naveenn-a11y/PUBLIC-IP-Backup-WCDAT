@@ -1,0 +1,24 @@
+{
+    "name": "repair-wink-de_PublicIP",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/repair-wink-dev-dev01-20240819172910/providers/Microsoft.Network/publicIPAddresses/repair-wink-de_PublicIP",
+    "etag": "W/\"e3e95b97-c3dd-406a-ad78-941ea2ab9cbd\"",
+    "location": "canadacentral",
+    "tags": {
+        "repair_source": "WINK-DEV-RG-DEVTOOLS-CAN-CENTRAL/wink-dev-dev01"
+    },
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "8746039e-bc38-4964-84e8-c4309f2d95b9",
+        "ipAddress": "4.205.98.157",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": []
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

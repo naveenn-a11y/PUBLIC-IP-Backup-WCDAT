@@ -1,0 +1,21 @@
+{
+    "name": "wink-dev-qa5-ip",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/wink-dev-rg-qaservers-can-central/providers/Microsoft.Network/publicIPAddresses/wink-dev-qa5-ip",
+    "etag": "W/\"19712d52-b8f1-4498-b282-34e4067c449b\"",
+    "location": "canadacentral",
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "8c3a4644-9dc2-4d1d-aaa4-8567edeb455d",
+        "ipAddress": "4.206.72.233",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": []
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

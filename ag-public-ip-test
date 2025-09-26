@@ -1,0 +1,24 @@
+{
+    "name": "ag-public-ip-test",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/wink-dev-rg-aks-gateway/providers/Microsoft.Network/publicIPAddresses/ag-public-ip-test",
+    "etag": "W/\"ec92150a-c3b9-48f6-a66a-df3d3aa0eb63\"",
+    "location": "canadacentral",
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "6e0773a8-75d5-4669-89ef-4efa633c466e",
+        "ipAddress": "52.138.59.101",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": [],
+        "ddosSettings": {
+            "protectionMode": "VirtualNetworkInherited"
+        }
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}

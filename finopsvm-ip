@@ -1,0 +1,24 @@
+{
+    "name": "finopsvm-ip",
+    "id": "/subscriptions/3060e039-9f25-40de-b208-dd1bf4690cb1/resourceGroups/finops-report-rg/providers/Microsoft.Network/publicIPAddresses/finopsvm-ip",
+    "etag": "W/\"c3fd3cbd-39c3-432c-a829-e0dd6a8cbfaa\"",
+    "location": "eastus",
+    "zones": [
+        "1"
+    ],
+    "properties": {
+        "provisioningState": "Succeeded",
+        "resourceGuid": "4c22fc78-a79d-4caa-ade7-d8f0ad715fca",
+        "ipAddress": "51.8.98.53",
+        "publicIPAddressVersion": "IPv4",
+        "publicIPAllocationMethod": "Static",
+        "idleTimeoutInMinutes": 4,
+        "ipTags": []
+    },
+    "type": "Microsoft.Network/publicIPAddresses",
+    "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+    },
+    "apiVersion": "2022-05-01"
+}
